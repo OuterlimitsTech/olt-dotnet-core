@@ -59,9 +59,10 @@ public class OltModelBuilderExtensionsTests : IAsyncLifetime
 
         // Assert
         var entityType = context.Model.FindEntityType(typeof(TestEntity));
-        var queryFilter = entityType.GetQueryFilter();
-        Assert.NotNull(queryFilter);
-        Assert.Contains("DeletedOn", queryFilter.Body.ToString());
+        Assert.NotNull(entityType);
+        var queryFilters = entityType.GetDeclaredQueryFilters();
+        Assert.NotEmpty(queryFilters);
+        Assert.Contains(queryFilters, filter => filter.Expression is not null && filter.Expression.Body.ToString().Contains("DeletedOn"));
     }
 
     public interface ITestEntity
