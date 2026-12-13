@@ -1,0 +1,64 @@
+# CODEOWNERS for OuterlimitsTech/olt-dotnet-core
+# Last path match wins. Users must have write access for ownership to take effect.
+# Docs: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owner for everything in the repo
+* @chrisstraw
+
+# Repository / CI configuration
+/.github/ @chrisstraw
+/.config/ @chrisstraw
+*.slnx @chrisstraw
+/.gitignore @chrisstraw
+
+# Shared build props
+/src/Directory.Build.props @chrisstraw
+/tests/Directory.Build.props @chrisstraw
+
+# ASP.NET Core
+/src/OLT.AspNetCore/ @chrisstraw
+/src/OLT.AspNetCore.Authentication.JwtBearer/ @chrisstraw
+/tests/OLT.AspNetCore.Tests/ @chrisstraw
+/tests/OLT.AspNetCore.Authentication.JwtBearer.Tests/ @chrisstraw
+
+# Core abstractions & libraries
+/src/OLT.Core.Attribute.Abstractions/ @chrisstraw
+/src/OLT.Core.CommandBus/ @chrisstraw
+/src/OLT.Core.CommandBus.Abstractions/ @chrisstraw
+/src/OLT.Core.DependencyInjection.Abstractions/ @chrisstraw
+/src/OLT.Core.Exception.Abstractions/ @chrisstraw
+/src/OLT.Core.Hosting.Abstractions/ @chrisstraw
+/src/OLT.Core.Model.Abstractions/ @chrisstraw
+/src/OLT.Core.Service.Abstractions/ @chrisstraw
+/tests/OLT.Core.Attribute.Abstractions.Tests/ @chrisstraw
+/tests/OLT.Core.CommandBus.Tests/ @chrisstraw
+/tests/OLT.Core.DependencyInjection.Abstractions.Tests/ @chrisstraw
+/tests/OLT.Core.Exception.Abstractions.Tests/ @chrisstraw
+/tests/OLT.Core.Hosting.Abstractions.Tests/ @chrisstraw
+/tests/OLT.Core.Model.Abstractions.Tests/ @chrisstraw
+/tests/OLT.Core.Service.Abstractions.Tests/ @chrisstraw
+
+# Entity Framework Core
+/src/OLT.Core.EntityFrameworkCore.Abstractions/ @chrisstraw
+/src/OLT.Core.EntityFrameworkCore.SqlServer.Abstractions/ @chrisstraw
+/src/OLT.EF.Core/ @chrisstraw
+/src/OLT.EF.Core.Services/ @chrisstraw
+/tests/OLT.Core.EntityFrameworkCore.Abstractions.Tests/ @chrisstraw
+/tests/OLT.Core.EntityFrameworkCore.SqlServer.Abstractions.Tests/ @chrisstraw
+/tests/OLT.EF.Core.Services.Tests.Automapper/ @chrisstraw
+/tests/OLT.EF.Core.Services.Tests.DataAdapter/ @chrisstraw
+/tests/OLT.EF.Core.Services.Tests.Lib/ @chrisstraw
+
+# Extensions
+/src/OLT.Extensions.Caching.Abstractions/ @chrisstraw
+/src/OLT.Extensions.Configuration/ @chrisstraw
+/src/OLT.Extensions.Configuration.Amazon.SystemManager/ @chrisstraw
+/src/OLT.Extensions.Configuration.Azure.AppConfig/ @chrisstraw
+/src/OLT.Extensions.General/ @chrisstraw
+/tests/OLT.Extensions.Configuration.Tests/ @chrisstraw
+/tests/OLT.Extensions.General.Tests/ @chrisstraw
+
+# Searchers
+/src/OLT.Searchers.DateRange/ @chrisstraw
+/src/OLT.Searchers.GenericFilter/ @chrisstraw
+/tests/OLT.Searchers.Tests/ @chrisstraw
