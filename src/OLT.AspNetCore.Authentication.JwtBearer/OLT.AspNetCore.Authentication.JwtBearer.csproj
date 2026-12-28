@@ -17,7 +17,7 @@
 	</ItemGroup>
 	
 	<ItemGroup>
-	  <PackageReference Include="OLT.Identity.ClaimTypeNames" Version="1.0.0" />
+	  <PackageReference Include="OLT.Identity.ClaimTypeNames" Version="1.1.0" />
 	</ItemGroup>
 
 	<ItemGroup>
