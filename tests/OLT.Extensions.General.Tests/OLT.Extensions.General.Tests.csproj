@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFramework>net10.0</TargetFramework>
+		<TargetFramework>net11.0</TargetFramework>
 		<!--<Nullable>enable</Nullable>-->
 		<IsPackable>false</IsPackable>
 	</PropertyGroup>
@@ -21,15 +21,20 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="OLT.Utility.AssemblyScanner" Version="2.1.0" />
-		<PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="10.0.0" />
-		<PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="10.0.0" />
-		<PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="10.0.0" />
+		<PackageReference Include="OLT.Utility.AssemblyScanner" Version="3.0.0" />
+		<PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="11.0.0" />
+		<PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="11.0.0" />
+		<PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="11.0.0" />
 	</ItemGroup>
 
 	<ItemGroup>
 		<ProjectReference Include="..\..\src\OLT.Core.Attribute.Abstractions\OLT.Core.Attribute.Abstractions.csproj" />
 		<ProjectReference Include="..\..\src\OLT.Extensions.General\OLT.Extensions.General.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <PackageReference Update="AwesomeAssertions" Version="9.6.0" />
+	  <PackageReference Update="coverlet.collector" Version="10.1.1" />
 	</ItemGroup>
 
 </Project>
