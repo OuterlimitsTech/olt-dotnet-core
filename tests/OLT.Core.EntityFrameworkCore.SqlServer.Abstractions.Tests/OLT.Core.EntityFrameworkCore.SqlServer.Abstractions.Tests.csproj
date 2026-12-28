@@ -16,11 +16,16 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>    
-    <PackageReference Include="Testcontainers.MsSql" Version="4.10.0" />
+    <PackageReference Include="Testcontainers.MsSql" Version="4.17.0" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\OLT.Core.EntityFrameworkCore.SqlServer.Abstractions\OLT.Core.EntityFrameworkCore.SqlServer.Abstractions.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Update="AwesomeAssertions" Version="9.6.0" />
+    <PackageReference Update="coverlet.collector" Version="10.1.1" />
   </ItemGroup>
 
 </Project>

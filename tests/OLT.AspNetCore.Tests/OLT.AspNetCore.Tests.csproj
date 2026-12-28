@@ -8,7 +8,7 @@
   <ItemGroup>
     <PackageReference Include="AspNetCore.Authentication.ApiKey" Version="9.0.0" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
-		<PackageReference Include="OLT.Utility.AssemblyScanner" Version="2.1.0" />
+		<PackageReference Include="OLT.Utility.AssemblyScanner" Version="3.0.0" />
     <PackageReference Include="Microsoft.AspNetCore.TestHost" Version="11.0.0" />
     <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="11.0.0" />
     <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="11.0.0" />
@@ -20,6 +20,12 @@
   <ItemGroup>
     <ProjectReference Include="..\..\src\OLT.AspNetCore\OLT.AspNetCore.csproj" />
     <ProjectReference Include="..\..\src\OLT.Extensions.General\OLT.Extensions.General.csproj" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+    <PackageReference Update="AwesomeAssertions" Version="9.6.0" />
+    <PackageReference Update="coverlet.collector" Version="10.1.1" />
   </ItemGroup>
 
 </Project>

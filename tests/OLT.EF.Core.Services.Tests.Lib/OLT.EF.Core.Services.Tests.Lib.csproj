@@ -7,12 +7,17 @@
   </PropertyGroup>
 
 	<ItemGroup>		
-		<PackageReference Include="Testcontainers.PostgreSql" Version="4.10.0" />
+		<PackageReference Include="Testcontainers.PostgreSql" Version="4.17.0" />
 	</ItemGroup>
 	
 	<ItemGroup>
 		<ProjectReference Include="..\..\src\OLT.Core.Exception.Abstractions\OLT.Core.Exception.Abstractions.csproj" />
 		<ProjectReference Include="..\..\src\OLT.EF.Core.Services\OLT.EF.Core.Services.csproj" />
+	</ItemGroup>
+	
+	<ItemGroup>
+	  <PackageReference Update="AwesomeAssertions" Version="9.6.0" />
+	  <PackageReference Update="coverlet.collector" Version="10.1.1" />
 	</ItemGroup>
 	
 </Project>

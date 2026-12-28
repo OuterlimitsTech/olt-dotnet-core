@@ -7,15 +7,20 @@
 
 
 	<ItemGroup>		
-		<PackageReference Include="AutoMapper.Collection" Version="12.0.0" />
+		<PackageReference Include="AutoMapper.Collection" Version="13.0.0" />
 		<PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="11.0.0" />
 		<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
-		<PackageReference Include="OLT.DataAdapters" Version="10.0.0" />
+		<PackageReference Include="OLT.DataAdapters" Version="11.0.0" />
 		<PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="11.0.0" />
 	</ItemGroup>
 
 	<ItemGroup>
 	  <ProjectReference Include="..\OLT.EF.Core.Services.Tests.Lib\OLT.EF.Core.Services.Tests.Lib.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <PackageReference Update="AwesomeAssertions" Version="9.6.0" />
+	  <PackageReference Update="coverlet.collector" Version="10.1.1" />
 	</ItemGroup>
 
 </Project>

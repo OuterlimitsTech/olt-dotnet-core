@@ -11,8 +11,8 @@
 		<PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="11.0.0" />
 		<PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="11.0.0" />
 		<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
-		<PackageReference Include="OLT.Extensions.DependencyInjection.AutoMapper" Version="15.0.0" />
-		<PackageReference Include="OLT.Utility.AssemblyScanner" Version="2.1.0" />
+		<PackageReference Include="OLT.Extensions.DependencyInjection.AutoMapper" Version="17.0.0" />
+		<PackageReference Include="OLT.Utility.AssemblyScanner" Version="3.0.0" />
 		<PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="11.0.0" />
 	</ItemGroup>
 
@@ -20,6 +20,11 @@
 		<ProjectReference Include="..\..\src\OLT.Core.Exception.Abstractions\OLT.Core.Exception.Abstractions.csproj" />
 		<ProjectReference Include="..\..\src\OLT.EF.Core.Services\OLT.EF.Core.Services.csproj" />
 		<ProjectReference Include="..\OLT.EF.Core.Services.Tests.Lib\OLT.EF.Core.Services.Tests.Lib.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <PackageReference Update="AwesomeAssertions" Version="9.6.0" />
+	  <PackageReference Update="coverlet.collector" Version="10.1.1" />
 	</ItemGroup>
 
 </Project>

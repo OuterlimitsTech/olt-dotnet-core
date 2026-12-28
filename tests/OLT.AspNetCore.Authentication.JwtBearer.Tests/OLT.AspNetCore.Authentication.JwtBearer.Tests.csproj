@@ -16,4 +16,9 @@
 		<ProjectReference Include="..\..\src\OLT.AspNetCore.Authentication.JwtBearer\OLT.AspNetCore.Authentication.JwtBearer.csproj" />
 	</ItemGroup>
 
+	<ItemGroup>
+	  <PackageReference Update="AwesomeAssertions" Version="9.6.0" />
+	  <PackageReference Update="coverlet.collector" Version="10.1.1" />
+	</ItemGroup>
+
 </Project>

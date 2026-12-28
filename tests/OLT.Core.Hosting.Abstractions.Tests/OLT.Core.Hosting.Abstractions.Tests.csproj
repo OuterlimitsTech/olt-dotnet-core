@@ -12,5 +12,10 @@
   <ItemGroup>
     <ProjectReference Include="..\..\src\OLT.Core.Hosting.Abstractions\OLT.Core.Hosting.Abstractions.csproj" />
   </ItemGroup>
+	
+  <ItemGroup>
+    <PackageReference Update="AwesomeAssertions" Version="9.6.0" />
+    <PackageReference Update="coverlet.collector" Version="10.1.1" />
+  </ItemGroup>
 
 </Project>
